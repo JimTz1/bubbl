@@ -1,31 +1,11 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>Word Guess</title>
-<link rel="stylesheet" href="style.css?v=3">
-</head>
-<body>
-<header class="topbar">
-  <button class="icon-btn" id="helpBtn" aria-label="How to play">?</button>
-  <h1>WORD GUESS</h1>
-  <button class="icon-btn" id="statsBtn" aria-label="Statistics">▥</button>
-</header>
-<main>
-  <p class="subtitle">GUESS THE 5-LETTER WORD</p>
-  <section id="board" class="board" aria-label="Guess board" role="grid"></section>
-  <p id="message" class="message" aria-live="polite"></p>
-  <section id="keyboard" class="keyboard" aria-label="On-screen keyboard"></section>
-  <button id="newGame" class="new-game">NEW GAME</button>
-</main>
-<div class="modal hidden" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
- <div class="modal-card"><button class="close" data-close aria-label="Close">×</button><h2 id="helpTitle">How to play</h2><p>Guess the word in 6 tries. Each guess must be a valid 5-letter word.</p><div class="example"><span class="tile correct">W</span><span>Right letter, right place.</span></div><div class="example"><span class="tile present">O</span><span>Right letter, wrong place.</span></div><div class="example"><span class="tile absent">X</span><span>Letter isn't in the word.</span></div><p class="small">A new daily word is ready each day. You can also start a practice game.</p></div>
-</div>
-<div class="modal hidden" id="statsModal" role="dialog" aria-modal="true" aria-labelledby="statsTitle">
- <div class="modal-card"><button class="close" data-close aria-label="Close">×</button><h2 id="statsTitle">Statistics</h2><div class="stats"><div><strong id="played">0</strong><span>Played</span></div><div><strong id="wins">0</strong><span>Won</span></div><div><strong id="streak">0</strong><span>Streak</span></div></div><p class="small" id="statNote">Your results are saved on this device.</p></div>
-</div>
-<script src="script.js?v=3"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff"><title>Word Guess</title><link rel="stylesheet" href="style.css?v=4"></head>
+<body><header class="topbar"><button class="icon-btn" id="helpBtn" aria-label="How to play">?</button><h1>WORD GUESS</h1><button class="icon-btn" id="statsBtn" aria-label="Statistics">▥</button></header>
+<main><nav class="controls"><label>GAME<select id="gameSelect"><option value="wordle">Wordle</option><option value="scramble">Word Scramble</option></select></label><label>LANGUAGE<select id="languageSelect"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option></select></label></nav>
+<p class="subtitle" id="subtitle">GUESS THE 5-LETTER WORD</p>
+<section id="wordlePanel"><section id="board" class="board" aria-label="Guess board" role="grid"></section><p id="message" class="message" aria-live="polite"></p><section id="keyboard" class="keyboard" aria-label="On-screen keyboard"></section></section>
+<section id="scramblePanel" class="scramble-panel hidden"><p class="scramble-label">UNSCRAMBLE THIS WORD</p><div id="scrambled" class="scrambled"></div><p id="scrambleHint" class="small"></p><form id="scrambleForm"><input id="scrambleInput" autocomplete="off" autocapitalize="characters" maxlength="12" placeholder="Type your answer"><button type="submit">CHECK</button></form><p id="scrambleMessage" class="message" aria-live="polite"></p></section>
+<button id="newGame" class="new-game">NEW WORD</button></main>
+<div class="modal hidden" id="helpModal" role="dialog" aria-modal="true"><div class="modal-card"><button class="close" data-close>×</button><h2>How to play</h2><p id="helpText">Guess the word in 6 tries. Green means correct place, yellow means the letter is in the word, and grey means it isn't.</p><p class="small">Play as many rounds as you like. Change the game or language whenever you want.</p></div></div>
+<div class="modal hidden" id="statsModal" role="dialog" aria-modal="true"><div class="modal-card"><button class="close" data-close>×</button><h2>Statistics</h2><div class="stats"><div><strong id="played">0</strong><span>Played</span></div><div><strong id="wins">0</strong><span>Won</span></div><div><strong id="streak">0</strong><span>Streak</span></div></div><p class="small">Your results are saved on this device.</p></div></div>
+<script src="script.js?v=4"></script></body></html>
