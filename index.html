@@ -1,5 +1,24 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062f3a"><title>Tideword — a little word game from the deep</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
-<body><div class="ocean-glow glow-one"></div><div class="ocean-glow glow-two"></div><header class="topbar"><a class="brand" href="#"><span class="brand-mark">✳</span> tideword<span class="brand-period">.</span></a><nav class="nav"><button class="nav-link active" data-panel="daily">Daily dive</button><button class="nav-link" data-panel="how">How to play</button><button class="nav-link" data-panel="stats">My stats</button></nav><button class="icon-button" id="soundButton" aria-label="Toggle sound">♫</button></header>
-<main class="shell"><section class="intro"><div class="eyebrow"><span class="live-dot"></span> YOUR DAILY DOSE OF WORDS</div><h1>Take a deep<br><em>dive.</em></h1><p class="subtitle">One secret word. Six guesses. A whole ocean of possibilities.</p></section><section class="game-card" aria-label="Daily word puzzle"><div class="game-topline"><span class="date-label" id="dateLabel">DAILY DIVE · TODAY</span><span class="streak-label">✦ <span id="streak">0</span> day streak</span></div><div class="board" id="board" aria-label="Guess board"></div><div class="message" id="message" role="status">Find the five-letter word hiding below the waves.</div><div class="keyboard" id="keyboard" aria-label="On-screen keyboard"></div><div class="game-actions"><button class="text-button" id="hintButton">Need a hint?</button><button class="text-button" id="resetButton">↻ New practice round</button></div></section><section class="below-grid"><article class="mini-card"><span class="mini-icon">🐚</span><div><h3>A fresh puzzle</h3><p>A new daily word is waiting every day.</p></div></article><article class="mini-card"><span class="mini-icon">🫧</span><div><h3>Play your way</h3><p>Take your time. There’s no clock down here.</p></div></article><article class="mini-card"><span class="mini-icon">🪸</span><div><h3>Keep your streak</h3><p>Come back tomorrow for another dive.</p></div></article></section><footer>MADE FOR CURIOUS MINDS <span>✳</span> TAKE IT ONE LETTER AT A TIME</footer></main>
-<dialog id="panelDialog" class="modal"><button class="close-button" id="closeDialog" aria-label="Close">×</button><div id="dialogContent"></div></dialog><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10111b">
+<title>Wordplay — your daily word game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✳</span> wordplay<span class="brand-period">.</span></a>
+<nav class="nav"><button class="nav-link active" data-panel="daily">Daily game</button><button class="nav-link" data-panel="how">How to play</button><button class="nav-link" data-panel="stats">My stats</button></nav>
+<button class="icon-button" id="soundButton" aria-label="Sound options">♫</button></header>
+<main class="shell">
+<section class="intro"><div class="eyebrow"><span class="live-dot"></span> A LITTLE DAILY BRAIN BOOST</div><h1>Find your<br><em>next word.</em></h1><p class="subtitle">One secret word. Six guesses. A fresh challenge every day.</p></section>
+<section class="game-card" aria-label="Daily word puzzle"><div class="game-topline"><span class="date-label" id="dateLabel">DAILY GAME · TODAY</span><span class="streak-label">✦ <span id="streak">0</span> day streak</span></div>
+<div class="board" id="board" aria-label="Guess board"></div><div class="message" id="message" role="status">Guess the five-letter word in six tries.</div><div class="keyboard" id="keyboard" aria-label="On-screen keyboard"></div>
+<div class="game-actions"><button class="text-button" id="hintButton">Need a hint?</button><button class="text-button" id="resetButton">↻ New practice round</button></div></section>
+<section class="below-grid"><article class="mini-card"><span class="mini-icon">✦</span><div><h3>A fresh challenge</h3><p>A new daily word is ready every day.</p></div></article><article class="mini-card"><span class="mini-icon">⌁</span><div><h3>Play at your pace</h3><p>No timer. Just you and the letters.</p></div></article><article class="mini-card"><span class="mini-icon">↗</span><div><h3>Build your streak</h3><p>Come back tomorrow for another round.</p></div></article></section>
+<footer>MADE FOR CURIOUS MINDS <span>✳</span> ONE LETTER AT A TIME</footer></main>
+<dialog id="panelDialog" class="modal"><button class="close-button" id="closeDialog" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+<script src="script.js"></script></body></html>
