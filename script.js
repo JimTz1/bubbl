@@ -6,7 +6,7 @@ el:{words:["ΑΓΑΠΗ","ΠΑΙΔΙ","ΗΛΙΟΣ","ΦΩΤΙΑ","ΜΑΥΡΟ","Λ�
 };
 BANK.el.words=BANK.el.words.filter(w=>!w.includes("?")&&[...w].length===5);
 const $=id=>document.getElementById(id);let lang="en",mode="wordle",answer="",scramble="",row=0,col=0,finished=false,guesses=[],keyStates={};
-function norm(s){return s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleUpperCase()}
+function norm(s){return s.toLocaleUpperCase()}
 function randomWord(){const a=BANK[lang].words;return a[Math.floor(Math.random()*a.length)]}
 function shuffle(s){let a=[...s];do{for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}}while(a.join("")===s);return a.join("")}
 function buildBoard(){ $("board").innerHTML="";for(let r=0;r<6;r++){const line=document.createElement("div");line.className="board-row";for(let c=0;c<5;c++){const t=document.createElement("div");t.className="tile";t.id="t"+r+c;line.append(t)}$("board").append(line)}}
